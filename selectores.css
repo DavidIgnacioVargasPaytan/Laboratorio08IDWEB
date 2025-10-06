@@ -1,0 +1,11 @@
+div p {
+    color: blue; 
+}
+h2 + p {
+    color: red; /* Esto solo se aplicaría si no existiera la regla h2 ~ p con 
+                     color purple, ya que es menos específica en el segundo párrafo. */
+}
+h2 ~ p {
+    color: purple; /* ESTA REGLA SOBRESCRIBE A LAS OTRAS en los 
+                        párrafos que cumplen esta condición. */
+}
