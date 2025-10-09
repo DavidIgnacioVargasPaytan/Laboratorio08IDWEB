@@ -1,6 +1,39 @@
-h1 {
-  text-align: center;
+/* EJERCICIO 8: Identidad y Navegación Base */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    margin: 0;
+    padding: 20px;
 }
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: white; 
+    margin: 0;
+    text-align: left;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+nav li {
+    display: inline;
+    margin-right: 20px;
+}
+
+/* EJERCICIO 4: Pseudo-elementos (index.html) */
 
 p::first-line {
   font-weight: bold;
@@ -34,4 +67,72 @@ p::first-letter {
 .servicios::after {
   content: " <---";
   color: green;
+}
+
+/* EJERCICIO 5: Selectores Avanzados (selectores.html) */
+
+div p {
+    color: blue; 
+}
+
+h2 + p {
+    color: red; 
+}
+
+h2 ~ p {
+    color: purple; 
+}
+
+/* EJERCICIO 6: Pseudo-clases para Enlaces (favoritos.html) */
+
+a:link {
+    color: green;
+    background-color: #e6ffe6; 
+    padding: 5px;
+    border-radius: 3px;
+    text-decoration: none;
+}
+
+a:visited {
+    color: purple;
+    background-color: #f3e6ff; 
+}
+
+a:hover {
+    color: red;
+    background-color: yellow;
+    cursor: pointer;
+}
+
+a:active {
+    color: orange;
+    background-color: #ffcc99; 
+}
+
+/* EJERCICIO 7: Lista de Tareas (tareas.html) */
+
+ol li:nth-child(odd) {
+    background-color: #ccc; 
+}
+
+ol li:nth-child(even) {
+    background-color: #e0e0e0; 
+    padding: 5px;
+}
+
+ol li::before {
+    content: "==> ";
+    font-weight: bold;
+    color: #007bff; 
+}
+
+ol li:hover {
+    cursor: pointer;
+    background-color: #f4f4f4; 
+}
+
+.hecha::after {
+    content: " V";
+    color: green;
+    font-weight: bold;
 }

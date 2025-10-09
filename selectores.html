@@ -4,24 +4,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Laboratorio 08 - Selectores Avanzados</title>
-    <link rel="stylesheet" href="selectores.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     
-    <p>Párrafo sin contenedor (No debe cambiar de color)</p>
+    <header>
+        <h1>Selectores Avanzados</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Pág. Principal (Pseudo-elementos)</a></li>
+                <li><a href="selectores.html">Pág. Selectores Avanzados (Actual)</a></li>
+                <li><a href="favoritos.html">Pág. Favoritos</a></li>
+                <li><a href="tareas.html">Pág. Tareas</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <div class="contenedor">
-        <h2>Título principal</h2>
-        <p>Primer párrafo. (Debe cambiar por ser hijo de div y hermano adyacente de h2)</p>
-        <p>Segundo párrafo. (Debe cambiar por ser hijo de div y hermano general de h2)</p>
-        <section>
-            <p>Párrafo anidado. (Debe cambiar por ser descendiente de div)</p>
-        </section>
-    </div>
+    <main>
+        <p>Párrafo sin contenedor (No debería tener estilo de color de este ejercicio)</p>
 
-    <h2>Otro Título</h2>
-    <p>Párrafo fuera del div. (Debe cambiar por ser hermano general de h2)</p>
-    <p>Otro párrafo fuera del div. (Debe cambiar por ser hermano general de h2)</p>
+        <div class="contenedor">
+            <h2>Título principal</h2>
+            <p>Primer párrafo.</p>
+            <p>Segundo párrafo.</p>
+            <section>
+                <p>Párrafo anidado.</p>
+            </section>
+        </div>
+
+        <h2>Otro Título</h2>
+        <p>Párrafo fuera del div.</p>
+        <p>Otro párrafo fuera del div.</p>
+    </main>
     
 </body>
 </html>
